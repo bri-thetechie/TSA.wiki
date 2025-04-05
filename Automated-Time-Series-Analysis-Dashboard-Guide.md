@@ -1,6 +1,3 @@
-# Automated Time Series Analysis Dashboard Guide
-
-This page provides a detailed guide to using the Automated Time Series Analysis Dashboard (app1.R).
 
 ## Overview
 
@@ -28,7 +25,3 @@ The main panel will display the results in the following tabs:
 * **GARCH Model:** Summary of the GARCH(1,1) model fitted to the residuals if heteroscedasticity is detected.
 * **Forecasting:** A plot of the forecast along with the forecast results. If a GARCH model was fitted, a forecast of the conditional variance might also be shown.
 * **Residual Analysis:** Results of various residual diagnostic tests (Shapiro-Wilk, Durbin-Watson, Box-Pierce, ARCH LM) and plots (residual plot, QQ-plot, ACF of residuals) to assess the model fit.
-
-## Interpretation
-
-[You can add brief explanations of how to interpret the outputs of each tab here. For example, what does a low p-value in the ADF test suggest? What patterns in the ACF/PACF plots might indicate?]
