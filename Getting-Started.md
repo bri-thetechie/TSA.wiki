@@ -1,6 +1,3 @@
-# Getting Started
-
-This page provides instructions on how to get the Time Series Analysis Shiny Apps running on your local machine.
 
 ## Prerequisites
 
